@@ -1,0 +1,43 @@
+Reading records: 20472ms
+Building index: 0ms
+1977480: Belvèze-du-Razès 2.090775 43.123570
+Query time: 1222051us
+312969745: кв 153 д 4 44.816496 61.844250
+Query time: 50238951us
+292993037: Camino Privatizado. No Circulación Libre -94.376831 18.075415
+Query time: 582161us
+260484329: Lorong Naluri Sukma 8/11 101.426595 3.231505
+Query time: 38658us
+18343067: Northwest 1101 B C -93.480958 38.457565
+Query time: 180436us
+31193133: Córrego Gurantã -55.957974 -11.815348
+Query time: 106513us
+10584657: Backler Place 149.055054 -35.343212
+Query time: 26529us
+3810328502: Kasza-hegy 19.438831 47.982822
+Query time: 6252us
+157623294: Whitneys Landing -76.588020 39.074277
+Query time: 11183us
+2416916075: Momononte -81.757215 8.558870
+Query time: 7581us
+19364801: Homestead Drive -71.569862 41.684669
+Query time: 59435us
+55474695: Nordstraße 8.475125 53.277482
+Query time: 82556us
+126787702: Via Tito Speri 12.827924 41.589596
+Query time: 84060us
+2714879507: La Réginié 2.154933 43.783661
+Query time: 13082us
+6741232: Bareikiškės 25.455643 54.612286
+Query time: 102801us
+8711307: Riverside -83.223069 42.543165
+Query time: 73861us
+71502524: فجر پنجم 51.315091 35.645541
+Query time: 42661us
+246483534: Avenida Dom Pedro -49.928169 -17.339567
+Query time: 85229us
+20956008: Derrick Drive -99.747484 33.156854
+Query time: 58594us
+25616113: Lakkajärvi 25.191146 61.659250
+Query time: 1416us
+Total query runtime: 53024010us
